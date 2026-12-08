@@ -46,6 +46,6 @@
 
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#1241](https://github.com/MentallyQuill/Tavernary/issues/1241) in [MentallyQuill/Tavernary](https://github.com/MentallyQuill/Tavernary)
+1. 🚀 Published release [Android direct-touch test — Pixel Fold](https://github.com/Ryah/pokerogue-offline/releases/tag/android-touch-v1.12.2.2-test.1) in [Ryah/pokerogue-offline](https://github.com/Ryah/pokerogue-offline)
 <!--END_SECTION:activity-->
 
