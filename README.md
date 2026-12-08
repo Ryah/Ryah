@@ -46,6 +46,6 @@
 
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Android direct-touch test — Pixel Fold](https://github.com/Ryah/pokerogue-offline/releases/tag/android-touch-v1.12.2.2-test.1) in [Ryah/pokerogue-offline](https://github.com/Ryah/pokerogue-offline)
+1. 🚀 Published release [Android direct touch — scrolling test build 2](https://github.com/Ryah/pokerogue-offline/releases/tag/android-touch-v1.12.2.2-test.2) in [Ryah/pokerogue-offline](https://github.com/Ryah/pokerogue-offline)
 <!--END_SECTION:activity-->
 
