@@ -46,6 +46,6 @@
 
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [VEXA - v1.5](https://github.com/Ryah/ST-Freaky-D20-Preset/releases/tag/v1.5) in [Ryah/ST-Freaky-D20-Preset](https://github.com/Ryah/ST-Freaky-D20-Preset)
+1. 🗣 Commented on [#181](https://github.com/PepePondo/PortHub/issues/181#issuecomment-8280306329) in [PepePondo/PortHub](https://github.com/PepePondo/PortHub)
 <!--END_SECTION:activity-->
 
